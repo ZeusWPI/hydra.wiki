@@ -1,3 +1,5 @@
+TODO: use http://www.tldrlegal.com/generate
+
 ## iOS
 
 ### RestKit
