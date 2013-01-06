@@ -1,1 +1,1 @@
-Welcome to the hydra wiki!
+Welcome to the Hydra wiki!
