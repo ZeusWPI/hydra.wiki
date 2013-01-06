@@ -1,3 +1,6 @@
+## SDK & emulator instructions
+Can be found [here](http://developer.android.com/sdk/installing/index.html)
+
 ## Netbeans
 1. Clone the source into a folder
 2. Fire up Netbeans
