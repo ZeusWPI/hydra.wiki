@@ -8,6 +8,9 @@ TODO: use http://www.tldrlegal.com/generate
 ### TestFlight
 [Terms of Use](https://testflightapp.com/tos/)
 
+### Facebook iOS sdk
+[Apache License 2.0](http://www.tldrlegal.com/license/apache-license-2.0-(apache-2.0)
+and [Facebook Developer Policy](https://developers.facebook.com/policy/)
 ## Android
 ### Zubhium
 Geen idee?
