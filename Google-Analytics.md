@@ -21,4 +21,5 @@ For consistent information between all platforms, these screen names should be u
 * Resto Menu
 * Schamper
 * Schamper > `article.title`
+* Settings
 * Urgent
