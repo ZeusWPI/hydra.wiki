@@ -23,13 +23,13 @@ Can be found [here](http://developer.android.com/sdk/installing/index.html)
 1. Clone the source into a folder
 2. Fire up Eclipse
 3. Install the Android plugins
-4. Choose File > Open Project
-5. Navigate to the local sources > android > libs
-6. Choose the ab-sherlock-2.0 folder
+4. Choose File > Import... > Existing Projects into Workspace
+5. Select root directory: local sources > android > libs
+6. Choose the ab-sherlock-2.0, FacebookSDK and StickyListHeaders_lib projects
 7. Click 'Open', the project gets imported
 8. Richt click on the project name, choose options, set build target to the highest Google API
 9. Click accept
-10. Choose File > Open Project
+4. Choose File > Import... > Existing Projects into Workspace
 11. Navigate to the local sources
 12. Choose the android folder and click open
 13. Do the same for the Hydra project
