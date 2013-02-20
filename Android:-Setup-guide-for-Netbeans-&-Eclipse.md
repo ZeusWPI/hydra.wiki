@@ -34,3 +34,5 @@ Can be found [here](http://developer.android.com/sdk/installing/index.html)
 12. Choose the android folder and click open
 13. Do the same for the Hydra project
 14. You should now be able to run the app
+
+If you still get errors: check if the compiler compliance level is 1.6 (instead of the default 1.5).
