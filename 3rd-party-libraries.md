@@ -19,6 +19,8 @@ and [Facebook Developer Policy](https://developers.facebook.com/policy/)
 ### ShareKit
 [MIT Licence](http://getsharekit.com/license)
 
+### TUSafariActivity
+[License](https://github.com/davbeck/TUSafariActivity/blob/master/LICENSE.md)
 
 ## Android
 ### Zubhium
