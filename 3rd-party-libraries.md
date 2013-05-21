@@ -9,6 +9,17 @@
 ### Facebook iOS sdk
 [Apache License 2.0](http://www.tldrlegal.com/license/apache-license-2.0-(apache-2.0)
 and [Facebook Developer Policy](https://developers.facebook.com/policy/)
+
+### SVProgressHUD
+[SVProgressHUD License](https://github.com/samvermette/SVProgressHUD/blob/master/LICENSE.txt) and [short version](http://www.tldrlegal.com/license/mit-license)
+
+### SDWebImage
+[MIT License](https://raw.github.com/rs/SDWebImage/master/LICENSE)
+
+### ShareKit
+[MIT Licence](http://getsharekit.com/license)
+
+
 ## Android
 ### Zubhium
 Geen idee?
