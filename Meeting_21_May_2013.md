@@ -19,8 +19,11 @@
 	*	Toevoegen van search functies
 	*	Abonneren op activiteiten van verenigingen + geofencing, zo dat je een melding krijgt als er een activiteit in de buurt is
 	*	Full schamper issues => nieuwe layout
+
 ## Aanwezig
+
 Tom, Wouter, Stijn, Feliciaan, Toon
+
 ## Vergadering
 
 *	Nieuwe layout:
