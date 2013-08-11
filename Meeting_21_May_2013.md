@@ -1,4 +1,3 @@
-# Bespreking 21 mei 2013
 ## Agendapunten:
 *	Nieuwe layout => sliding/swiping menus (bv. https://github.com/jfeinstein10/SlidingMenu)
 *	Roadmap uitwerken
