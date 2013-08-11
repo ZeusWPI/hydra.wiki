@@ -1,6 +1,6 @@
 ## Agendapunten:
-*	Nieuwe layout => sliding/swiping menus (bv. https://github.com/jfeinstein10/SlidingMenu)
-*	Roadmap uitwerken
+*	Nieuwe layout => **sliding/swiping menus** (bv. https://github.com/jfeinstein10/SlidingMenu)
+*	**Roadmap** uitwerken
 	*	zeker nieuwe versie voor het begin van het jaar in verband met static content in info
 *	iOS: updaten libraries => min iOS versie 5.0
 	*	Wat zou dit van vooruitgang of meer mogelijkheden bieden?
@@ -12,10 +12,10 @@
 	*	Misschien overstappen naar een dagelijks/wekelijks/... pullsysteem voor deze info om dit soort aanpassingen onnodig te maken
 *	Wat met de hogeschool richtingen die unief worden, die restos?
 *	Nieuwe features:
-	*	twitterfeed van door gebruiker zelf te kiezen UGent-twitterkanalen? (bv. #ugent, #research@UGent,...) ; kan ev. ook in de huidige nieuwsfeed geintegreerd worden => Trusted sources vastleggen (eventueel via pull request zodat toevoegen gemakkelijk wordt)? 
-	*	Tablet support/optimalisatie?
-	*	[Android]: sneltoetsen maken voor de homescreens waarmee de gebruiker hydra rechtstreeks in de nieuwsfeed / resto menu / â€¦ kan starten
-	*	[Android]: Toevoegen van Resto Widget
+	*	**twitterfeed** van door gebruiker zelf te kiezen UGent-twitterkanalen? (bv. #ugent, #research@UGent,...) ; kan ev. ook in de huidige nieuwsfeed geintegreerd worden => Trusted sources vastleggen (eventueel via pull request zodat toevoegen gemakkelijk wordt)? 
+	*	**Tablet** support/optimalisatie?
+	*	[Android]: **sneltoetsen** maken voor de homescreens waarmee de gebruiker hydra rechtstreeks in de nieuwsfeed / resto menu / â€¦ kan starten
+	*	[Android]: Toevoegen van **Resto Widget**
 	*	Toevoegen van search functies
 	*	Abonneren op activiteiten van verenigingen + geofencing, zo dat je een melding krijgt als er een activiteit in de buurt is
 	*	Full schamper issues => nieuwe layout
