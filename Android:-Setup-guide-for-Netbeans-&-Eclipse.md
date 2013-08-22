@@ -5,21 +5,18 @@ Can be found [here](http://developer.android.com/sdk/installing/index.html)
 1. Clone the source into a folder
 2. Fire up Netbeans
 3. Install the [nbandroid](http://www.nbandroid.org/p/installation.html) plugins
-4. Choose File > Open Project
-5. Navigate to the local sources > android > libs
-6. Choose the ab-sherlock-2.0 folder
-7. Click 'Open', the project gets imported as a Maven project
-8. Locate the pom.xml file and delete it, the project should automaticly be converted to a normal Android project
-9. Richt click on the project name, choose options, set build target to the highest Google API
-10. Click accept
-11. Choose File > Open Project
-12. Navigate to the local sources
-13. Choose the android folder and click open. The project should get gets imported as a normal Android project
-14. Click right on the Actionbarsherlock project and choose for clean & build
-15. Do the same for the Hydra project
-16. You should now be able to run the app
+4. Choose `File` > `Open Project`
+5. Navigate to your local Hydra repository
+6. Select `android`. It should have a yellow android-symbol in front of it
+7. Select `Open project`
+8. Herhaal dit voor de de volgende paden:
+   * `android/libs/facebook/facebook`
+   * `android/libs/ActionBar-PullToRefresh/library`
+   * `android/libs/ActionBarSherlock/actionbarsherlock`
+   * `android/libs/google-play-services_lib`
+   * `android/libs/StickyListHeaders/library`
 
-## Eclipse
+## Eclipse OUTDATED
 1. Clone the source into a folder
 2. Fire up Eclipse
 3. Install the Android plugins
