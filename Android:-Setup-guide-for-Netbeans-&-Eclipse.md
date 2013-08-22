@@ -9,12 +9,13 @@ Can be found [here](http://developer.android.com/sdk/installing/index.html)
 5. Navigate to your local Hydra repository
 6. Select `android`. It should have a yellow android-symbol in front of it
 7. Select `Open project`
-8. Herhaal dit voor de de volgende paden:
+8. Repeat this for the following paths:
    * `android/libs/facebook/facebook`
    * `android/libs/ActionBar-PullToRefresh/library`
    * `android/libs/ActionBarSherlock/actionbarsherlock`
    * `android/libs/google-play-services_lib`
    * `android/libs/StickyListHeaders/library`
+9. Right click android and select `Clean and build`
 
 ## Eclipse OUTDATED
 1. Clone the source into a folder
