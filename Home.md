@@ -6,5 +6,6 @@ Welcome to the Hydra wiki!
 * Our page how [Google Analytics](https://github.com/ZeusWPI/hydra/wiki/Google-Analytics) needs to be implemented.
 * Our [icon library](https://github.com/ZeusWPI/hydra/wiki/Icons)
 * Startup guides for the Android app for Netbeans and Eclipse can be found [here](https://github.com/ZeusWPI/hydra/wiki/Android:-Setup-guide-for-Netbeans-&-Eclipse)
+* Startup guide for [iOS](https://github.com/ZeusWPI/hydra/wiki/Setup-guide-iOS)
 
 Artwork for Hydra can be found on [Dropbox](http://db.tt/ON9B2iJR). If you need to add something to this folder, please contact [Javache](http://github.com/javache).
