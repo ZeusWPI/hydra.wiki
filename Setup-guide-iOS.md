@@ -1,3 +1,4 @@
+1. Install `Xcode.app` from the Mac App Store
 1. Install cocoapods: (sudo) gem install cocoapods
 2. Clone source to folder
 3. `cd` to hydra/iOS
