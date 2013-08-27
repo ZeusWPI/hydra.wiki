@@ -6,6 +6,6 @@ Examples:
 
 * `android/association-filter`
 * `ios/bug/231`
-* `wp/`
+* `wp/some-branch`
 
 More information on this convention can be found [here](http://stackoverflow.com/questions/273695/git-branch-naming-best-practices/6065944#6065944).
