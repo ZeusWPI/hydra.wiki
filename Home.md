@@ -3,6 +3,7 @@ Welcome to the Hydra wiki!
 * Our [roadmap](https://github.com/ZeusWPI/hydra/wiki/roadmap)
 * The page which contains the [3rd party libraries](https://github.com/ZeusWPI/hydra/wiki/3rd-party-libraries) we use.
 * The [Code Formatting Guidelines](https://github.com/ZeusWPI/hydra/wiki/Java-Style-Guidelines) for Android
+* [Branch naming conventions](Branch-naming-conventions)
 * Our page how [Google Analytics](https://github.com/ZeusWPI/hydra/wiki/Google-Analytics) needs to be implemented.
 * Our [icon library](https://github.com/ZeusWPI/hydra/wiki/Icons)
 * [Startup guides for the Android app for Netbeans and Eclipse](https://github.com/ZeusWPI/hydra/wiki/Android:-Setup-guide-for-Netbeans-&-Eclipse)
