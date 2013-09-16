@@ -1,5 +1,5 @@
 ## iOS
-
+To generate the acknowledgements follow [the guide](https://github.com/ZeusWPI/hydra/wiki/iOS-Acknowledgements)
 ### RestKit
 [Apache License 2.0](http://www.tldrlegal.com/license/apache-license-2.0-(apache-2.0)
 
