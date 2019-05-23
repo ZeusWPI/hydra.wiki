@@ -1,3 +1,13 @@
+***
+# WARNING
+This wiki is severely out-of-date and no longer maintained. See the following places for new, up-to-date, information:
+- [Android repo](https://github.com/ZeusWPI/hydra-android)
+- [iOS repo](https://github.com/ZeusWPI/hydra-iOS)
+- [API docs](https://github.com/ZeusWPI/hydra/blob/master/api.md)
+- [Deployment docs](https://github.com/ZeusWPI/hydra/blob/master/deployment.md)
+
+***
+
 Welcome to the Hydra wiki!
 
 * Our [roadmap](https://github.com/ZeusWPI/hydra/wiki/roadmap)
